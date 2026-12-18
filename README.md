@@ -38,7 +38,7 @@ I work across the full lifecycle: designing APIs and database schemas, building 
 
 ### BACKEND & LANGUAGES
 
-<img src="https://skillicons.dev/icons?i=py,django,fastapi,flask,nodejs,js,graphql" />
+<img src="https://skillicons.dev/icons?i=py,django,fastapi,flask,nodejs,graphql" />
 
 ### FRONTEND
 
