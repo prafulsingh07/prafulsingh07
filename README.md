@@ -19,7 +19,7 @@
 
 ## `01` — 💫 About Me:
 
-I'm **Praful Singh**, a Senior Python Engineer with 7+ years of experience (6+ in professional Python) building high-volume, payment-critical backend systems and finance data pipelines.
+I'm **Praful Singh**, a Senior Python Engineer with 7+ years of experience building high-volume, payment-critical backend systems and finance data pipelines.
 
 I work across the full lifecycle: designing APIs and database schemas, building background processing, deploying on AWS, and mentoring developers.
 
