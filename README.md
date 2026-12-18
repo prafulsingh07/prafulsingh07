@@ -17,7 +17,7 @@
 
 ---
 
-## `01` — Who I Am
+## `01` — 💫 About Me:
 
 I'm **Praful Singh**, a Senior Python Engineer with 7+ years of experience (6+ in professional Python) building high-volume, payment-critical backend systems and finance data pipelines.
 
