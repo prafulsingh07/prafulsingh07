@@ -54,7 +54,7 @@ I work across the full lifecycle: designing APIs and database schemas, building 
 
 ### TOOLS
 
-<img src="https://skillicons.dev/icons?i=jest,postman,bitbucket,sentry,grafana,heroku" />
+<img src="https://skillicons.dev/icons?i=vscode,pycharm,postman,bitbucket,sentry,grafana,heroku,jest,prometheus" />
 
 </div>
 </br>
